@@ -1315,6 +1315,7 @@ Respond to the latest STUDENT message.
 
         col1, col2, col3 = st.columns(3)
 
+
         with col1:
             if st.button("💾 Save Notes", type="primary"):
                 if notes_value.strip():
@@ -1363,12 +1364,7 @@ Respond to the latest STUDENT message.
                 render_colored_notes(notes_value)
 
         st.divider()
-        notes_value = st.text_area(
-    "✍️ Write, paste, or edit your notes",
-    key="notes_editor",
-    height=430,
-    placeholder="Add headings, key concepts, examples and revision points here..."
-)
+     
 
         # -------------------------------------------------
         # AI FLASHCARDS
